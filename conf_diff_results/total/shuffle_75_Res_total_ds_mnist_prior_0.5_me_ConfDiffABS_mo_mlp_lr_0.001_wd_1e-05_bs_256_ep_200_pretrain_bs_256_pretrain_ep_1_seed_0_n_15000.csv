@@ -1,0 +1,5 @@
+run_idx,acc,std
+1,0.675548,None
+2,0.678380,None
+3,0.685099,None
+in total,0.679676,0.004906
