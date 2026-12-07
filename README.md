@@ -3,7 +3,7 @@
 ## Teammates
 Jenylee Diaz Munoz 
 - jdiazmu1@binghamton.edu
-- beelee115
+- beelee115  
 Jessica Chen (jchen753@binghamton.edu)
 
 ## Contributions
