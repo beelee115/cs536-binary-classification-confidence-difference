@@ -7,6 +7,7 @@
   
 **Jessica Chen**
 - jchen753@binghamton.edu
+- chen-j3
 
 ## Contributions
 Jenylee:  Worked on half of the report including the abstract, introduction, part of background, majority of methodology, experimental setup, and hypothesis 2, interaction between teacher training and confidence alignment of the report. Additionally, I also ran the reproduction numbers and the code for both of our hypothesis via Google Colab. I also helped by creating some sample graphs we can go off. I also transferred our data from Google Drive to the GitHub repo.
